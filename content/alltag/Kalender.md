@@ -34,12 +34,12 @@ Ab dem Werk Zyklus 0 wurde die Kalenderzählung auf diese Weise eingeführt.
 ___
 
 1 Monat
-2 Region zuständig als Veranstalter Festtage
+2 Region zuständig als Veranstalter/ Organisator
 3 Festtage
 
 ___
 1Vyruh (1-32).01
-2[[Calypspass]]
+2[[Kalypspass]]
 
 3Feiertage
 Schriftmeer
