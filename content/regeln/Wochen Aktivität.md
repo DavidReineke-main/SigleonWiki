@@ -54,7 +54,7 @@ und die Kreaturen die darin leben. Du kannst neue Routen entdecken. Die Bewegung
 Wenn du Kundschaftest erhältst du Ressourcen aus dem Gebiet in welches du Fuß setzt. 
 
 
-==Nachforschungen==
+==Studium==
 
 Wechsel einen der dir möglichen Zauber oder Zaubertricks
 
