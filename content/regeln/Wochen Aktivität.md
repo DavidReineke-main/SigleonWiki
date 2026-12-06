@@ -23,7 +23,7 @@ DC 20 Einkommen x4
 
 1.Tränke herstellen
 2.Körper Modifikation durchführen
-3.Eigene Forschung vorantreiben
+3.Eigene Forschung vorantreiben 
 4.Magische Items herstellen = Werke
 
 | Werksschmiede:      | Credits | Ressource                      | Zeit     |
