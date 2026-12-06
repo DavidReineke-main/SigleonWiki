@@ -97,7 +97,7 @@ Deine Aktivität erfordert Körperliche Anstrengung was folgende Effekte für di
 (Ein Levelaufstieg wird auch durch Meilensteine erreicht. Levelaufstieg durch Meilenstein resettet nicht dein Trainingseinheiten)
 
 
-==Soziales==
+==Sozial==
 
 Wechsel eine Fertigkeit mit einer anderen Fertigkeit.
 
