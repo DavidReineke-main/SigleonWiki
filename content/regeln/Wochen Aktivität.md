@@ -90,10 +90,9 @@ Deine Aktivität erfordert Körperliche Anstrengung was folgende Effekte für di
 | Level | Training |
 | ----- | -------- |
 | 1-4   | 4x       |
-| 5-8   | 5x       |
-| 9-12  |          |
-| 13-16 | 7x       |
-| 17-20 | 8x       |
+| 5-12  | 5x       |
+| 13-20 | 6x       |
+
 
 (Ein Levelaufstieg wird auch durch Meilensteine erreicht. Levelaufstieg durch Meilenstein resettet nicht dein Trainingseinheiten)
 
